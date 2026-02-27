@@ -1,0 +1,96 @@
+# ========================================
+# Git Ignore File
+# Mugabe Portfolio E-Commerce
+# ========================================
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE and Editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# Windows system files
+AppData/
+NTUSER.*
+*.jtx
+Comms/
+
+# Dependency directories
+node_modules/
+vendor/
+composer.lock
+package-lock.json
+yarn.lock
+
+# Log files
+*.log
+logs/
+error_log
+access_log
+
+# Environment and configuration files
+.env
+.env.local
+.env.*.local
+config.php
+
+# Database files
+*.sql
+*.sqlite
+*.sqlite3
+
+# Uploads and media (keep structure, ignore files)
+backend/uploads/*
+!backend/uploads/.gitkeep
+!backend/uploads/index.php
+
+# Cache and temporary files
+cache/
+temp/
+tmp/
+*.tmp
+*.cache
+
+# Build and compiled files
+dist/
+build/
+*.min.js
+*.min.css
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Large media files
+*.mp4
+*.mov
+*.avi
+*.wmv
+*.mp3
+*.wav
+
+# Compressed files
+*.zip
+*.rar
+*.tar
+*.gz
+*.7z
+
+# Other
+*.pid
+*.seed
+*.pid.lock
